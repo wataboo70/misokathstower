@@ -1,0 +1,23 @@
+
+Running 18 tests using 11 workers
+
+  ok  3 [desktop-chromium] › e2e\toolchain.spec.ts:8:1 › uses the required responsive viewport (15ms)
+  ok  2 [desktop-chromium] › e2e\layout.spec.ts:16:3 › layout › score region and all placement buttons are visible at 1280x800 (1.2s)
+  ok  6 [mobile-chromium] › e2e\layout.spec.ts:26:3 › layout › canvas and controls are visible at 390x844 without horizontal overflow (1.6s)
+  ok  5 [desktop-chromium] › e2e\startup.spec.ts:19:1 › whitespace-only name keeps start disabled and stays on setup (1.6s)
+  ok  1 [desktop-chromium] › e2e\match-flow.spec.ts:101:3 › match flow › rejects stale and duplicate outcomes (2.2s)
+  ok  4 [mobile-chromium] › e2e\layout.spec.ts:16:3 › layout › score region and all placement buttons are visible at 1280x800 (1.8s)
+  ok  9 [desktop-chromium] › e2e\match-flow.spec.ts:64:3 › match flow › enters four names and moves from setup to playing (1.7s)
+  ok 10 [desktop-chromium] › e2e\startup.spec.ts:3:1 › fresh page opens directly on name entry without login or room UI (918ms)
+  ok 13 [mobile-chromium] › e2e\startup.spec.ts:19:1 › whitespace-only name keeps start disabled and stays on setup (780ms)
+  ok 11 [desktop-chromium] › e2e\layout.spec.ts:26:3 › layout › canvas and controls are visible at 390x844 without horizontal overflow (1.1s)
+  ok 12 [mobile-chromium] › e2e\match-flow.spec.ts:101:3 › match flow › rejects stale and duplicate outcomes (2.0s)
+  ok 14 [mobile-chromium] › e2e\match-flow.spec.ts:64:3 › match flow › enters four names and moves from setup to playing (931ms)
+  ok 18 [mobile-chromium] › e2e\toolchain.spec.ts:8:1 › uses the required responsive viewport (11ms)
+  ok 16 [mobile-chromium] › e2e\startup.spec.ts:3:1 › fresh page opens directly on name entry without login or room UI (576ms)
+  ok  7 [desktop-chromium] › e2e\match-flow.spec.ts:134:3 › match flow › drives successful placements, resets, and penalized ranking (5.0s)
+  ok  8 [desktop-chromium] › e2e\match-flow.spec.ts:91:3 › match flow › cycles turn order through all four players (7.6s)
+  ok 17 [mobile-chromium] › e2e\match-flow.spec.ts:134:3 › match flow › drives successful placements, resets, and penalized ranking (4.6s)
+  ok 15 [mobile-chromium] › e2e\match-flow.spec.ts:91:3 › match flow › cycles turn order through all four players (7.2s)
+
+  18 passed (16.2s)
