@@ -1,0 +1,82 @@
+/*
+ * Responsive presentation for the match screen.
+ *
+ * Expected markup: a wrapper with class "game-layout" containing two regions,
+ * "game-region" (the Canvas) and "score-region" (GameHud, which includes the
+ * placement controls). The Canvas is sized by CSS only; the logical world stays
+ * 720 x 900 in physics and rendering code.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.game-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+  gap: 16px;
+  align-items: start;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.game-region,
+.score-region {
+  min-width: 0;
+}
+
+.game-region canvas {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.score-region {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.score-region [role='group'] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.score-region button {
+  min-height: 44px;
+  min-width: 44px;
+  flex: 1 1 auto;
+}
+
+@media (max-width: 600px) {
+  .game-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 8px;
+  }
+
+  .game-region canvas {
+    max-width: 100%;
+  }
+
+  .score-region [role='group'] {
+    flex-wrap: nowrap;
+  }
+
+  .score-region button {
+    font-size: 16px;
+  }
+}
